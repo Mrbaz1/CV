@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Curriculum Vitae</title>
+    </head>
+    <body>
+        <h1>ABBAS BASHIR SULEIMAN</h1>
+
+        <P>No. 75 Cadastral zone FHA Lugbe Abuja</P>
+        <p>abbassuleiman96@gmail.com</p>
+        <p>+2348069559186</p>
+
+        <h2>Professional Summary</h2>
+
+        <p>HTML, CSS & Javascript developer + Devops Enthusiast with a decade of success <br>leading teams 
+        in delivering appropriate technology solutions for desktop and mobile products.</p>
+
+        <p>Comprehensive knowledge of enterprise architecture , agile methodologies, remote work,<br>
+        cloud service and web-based applications.</p>
+
+        <h2>Employment History</h2>
+        <b>Front-End Developer / Devops @ BAS TECH Ent.</b>
+    </body>
+</html>
+    
